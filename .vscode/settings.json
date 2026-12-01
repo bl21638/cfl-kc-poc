@@ -1,0 +1,10 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "cucumberautocomplete.steps": [
+    "apps/marketing/cypress/e2e/**/*.{js,ts}",
+    "apps/marketing/cypress/support/step_definitions/*.{js,ts}",
+    "packages/ui/**/*.steps.{js,ts,jsx,tsx}"
+  ],
+  "cucumberautocomplete.strictGherkinCompletion": false
+}
